@@ -41,6 +41,8 @@ Shortcuts are used to implement the less commonly used features. This is to ensu
 | Ctrl + **d**                  | Download captions         | 
 | Ctrl + **l**                  | Toggle Loop               | 
 | Ctrl + **i**                  | Toggle Info Window        | 
+| Ctrl + **]**                  | Next Media                | 
+| Ctrl + **[**                  | Previous Media            | 
 -------------------------------------------------------------
 
 ##  Supported Formats
@@ -49,4 +51,8 @@ It must be understood that file format support is decided by the browser. We cou
 
 ##  Drag & Drop
 
-File along with its corresponding subtitle file can be dragged and dropped onto the player.
+Files along with their corresponding subtitle files can be dragged and dropped onto the player. The order of selection is important. To ensure that the subtitles are properly matched, select all the media files first and then the subtitles in the same order or select the files and the corresponding subtitle files together.
+
+> **If A.mp4, B.ogg, C.mkv are the video files and A.srt, B.srt and C.srt are the subtitle files, then selection should be either**     
+> **A.mp4, B.ogg and C.mkv and then A.srt, B.srt and C.srt (or)**     
+> **A.mp4 and A.srt, B.ogg and B.srt, C.mkv and C.srt**    
