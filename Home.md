@@ -26,15 +26,15 @@ Shortcuts are used to implement the less commonly used features. This is to ensu
 | **Spacebar**                  | Play/Pause                |
 | Shift/Alt/Ctrl + **Right**    | Seek Forward (3/10/60)    |
 | Shift/Alt/Ctrl + **Left**     | Seek Backward (3/10/60)   |
-| Ctrl + **Up**                 | Increase Volume           |
-| Ctrl + **Down**               | Decrease Volume           |
+| Ctrl + **Up/Down**            | Increase/Decrease Volume  |
 | Ctrl + **a**                  | Cycle Aspect Ratio        |
 | Ctrl + **f**                  | Toggle Fulscreen          |
 | Ctrl + **x**                  | Increase Caption Delay    |
 | Ctrl + **z**                  | Decrease Caption Delay    |
 | Ctrl + **+**                  | Increase Caption Size     |
 | Ctrl + **-**                  | Decrease Caption Size     |
-| Ctrl + Alt + **Arrows**       | Reposition Captions       |
+| Ctrl + Shift + **Arrows**     | Reposition Captions       |
+| Shift + **Up/Down**           | Inc/Dec Brightness        |
 | Ctrl + **.**                  | Increase Playback Speed   |
 | Ctrl + **,**                  | Decrease Playback Speed   |
 | Ctrl + **/**                  | Reset Playback Speed      | 
@@ -43,6 +43,7 @@ Shortcuts are used to implement the less commonly used features. This is to ensu
 | Ctrl + **i**                  | Toggle Info Window        | 
 | Ctrl + **]**                  | Next Media                | 
 | Ctrl + **[**                  | Previous Media            | 
+| Ctrl + **q**                  | Cycle Playlist Navigation | 
 -------------------------------------------------------------
 
 ##  Supported Formats
