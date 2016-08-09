@@ -15,7 +15,7 @@ The media controls panel allows the user to quickly access the most used actions
 6. Closed Caption Button - Used to select caption from filesystem, caption from list of downloaded captions, caption encoding, caption language, caption delay and size.
 7. Volume - Represents volume.
 8. Settings Panel - Can be used to change some of the settings. More to come.
-9. Info Panel - Provided information about the app.
+9. Info Panel - Provides information about the app.
 10. Help Button - Opens the help screen.
 11. FullScreen Button - Toggles fullscreen.
 
@@ -68,15 +68,15 @@ The Audio Delay is implemented with the help of WebAudio API. Unfortunately, neg
 
 ## FAQS
 
-1. Why isn't 'video of some file format' not working?
-     Google Chrome Browser supports only a limited number of file formats and codecs. This app doesn't add any support for new formats. The problem is difficult to solve. Try converting your file to a supported format (mp4/webm).
+**1. Why isn't 'video of some file format' not working?**  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Google Chrome Browser supports only a limited number of file formats and codecs. This app doesn't add any support for new formats. The problem is difficult to solve. Try converting your file to a supported format (mp4/webm).
 
-2. When I use 'insert language' captions, weird question marks appear instead of proper text.
-     Try changing the encoding under the closed captions menu on the control panel. Usually, the correct encoding depends upon the language and the platform in which the subtitle was created. Try googling for the correct format for your language. The selection is remembered so you dont have to change it every time.
+**2. When I use 'insert language' captions, weird question marks appear instead of proper text.**  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Try changing the encoding under the closed captions menu on the control panel. Usually, the correct encoding depends upon the language and the platform in which the subtitle was created. Try googling for the correct format for your language. The selection is remembered so you dont have to change it every time.
 
-3. What about ChromeCast?
-     Not supported for now. Might change in the future. Donate via Flattr to boost our morale so that we can work faster! :)
+**3. What about ChromeCast?**  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Not supported for now. Might change in the future. Donate via Flattr to boost our morale so that we can work faster! :)
 
-4. Where can I post feature requests or report bugs?
-     Here on GitHub would be the most ideal place. Create an account if don't have one and report bugs and make requests. Please go through the already existing requests/reports to avoid duplication. Also try you best to provide information while making bug reports. A simple 'doesn't work' is not going to help us at all. You could also use Chrome Web Store to make reports but GitHub is more preferable.
+**4. Where can I post feature requests or report bugs?**  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Here on GitHub would be the most ideal place. Create an account if don't have one and report bugs and make requests. Please go through the already existing requests/reports to avoid duplication. Also try you best to provide information while making bug reports. A simple 'doesn't work' is not going to help us at all. You could also use Chrome Web Store to make reports but GitHub is more preferable.
 
