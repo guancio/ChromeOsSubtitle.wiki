@@ -24,30 +24,27 @@ Shortcuts are used to implement the less commonly used features. This is to ensu
 
 | **Shortcut**                  | **Functionality**         |
 |:-----------------------------:|:-------------------------:|
-| Ctrl + **o**                  | Open Media                |
+| Ctrl + **O**                  | Open Media                |
 | **Spacebar**                  | Play/Pause                |
 | Shift/Alt/Ctrl + **Right**    | Seek Forward (3/10/60)    |
 | Shift/Alt/Ctrl + **Left**     | Seek Backward (3/10/60)   |
 | Ctrl + **Up/Down**            | Increase/Decrease Volume  |
-| Ctrl + **a**                  | Cycle Aspect Ratio        |
-| Ctrl + **f**                  | Toggle Fulscreen          |
-| Ctrl + **x**                  | Increase Caption Delay    |
-| Ctrl + **z**                  | Decrease Caption Delay    |
-| Ctrl + **+**                  | Increase Caption Size     |
-| Ctrl + **-**                  | Decrease Caption Size     |
+| Ctrl + **A**                  | Cycle Aspect Ratio        |
+| Ctrl + **F**                  | Toggle Fulscreen          |
+| Ctrl + **X**/**Z**            | Change Caption Delay      |
+| Ctrl + **+**/**-**            | Change Caption Size       |
 | Ctrl + Shift + **Arrows**     | Reposition Captions       |
-| Shift + **Up/Down**           | Inc/Dec Brightness        |
-| Ctrl + **.**                  | Increase Playback Speed   |
-| Ctrl + **,**                  | Decrease Playback Speed   |
+| Shift + **Up/Down**           | Change Brightness         |
+| Ctrl + **.**/**,**            | Change Play Rate (Fine)   |
+| Ctrl + Shift + **.**/**,**    | Change Play Rate (Coarse) |
 | Ctrl + **/**                  | Reset Playback Speed      | 
-| Ctrl + **d**                  | Download captions         | 
-| Ctrl + **l**                  | Toggle Loop               | 
-| Ctrl + **i**                  | Toggle Info Window        | 
-| Ctrl + **]**                  | Next Media                | 
-| Ctrl + **[**                  | Previous Media            | 
-| Ctrl + **q**                  | Cycle Playlist Navigation | 
-| Alt + **.**                   | Increase Audio Delay      | 
-| Alt + **,**                   | Decrease Audio Delay      | 
+| Ctrl + **D**                  | Download captions         | 
+| Ctrl + **L**                  | Toggle Loop               | 
+| Ctrl + **I**                  | Toggle Info Window        | 
+| Ctrl + **H**                  | Toggle Help Window        | 
+| Ctrl + **]**/**[**            | Next/Previous Media       | 
+| Ctrl + **Q**                  | Cycle Playlist Navigation | 
+| Alt + **Period**/**Comma**    | Change Audio Delay        | 
 -------------------------------------------------------------
 
 ##  Supported Formats
@@ -72,7 +69,7 @@ The Audio Delay is implemented with the help of WebAudio API. Unfortunately, neg
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Google Chrome Browser supports only a limited number of file formats and codecs. This app doesn't add any support for new formats. The problem is difficult to solve. Try converting your file to a supported format (mp4/webm).
 
 **2. When I use 'insert language' captions, weird question marks appear instead of proper text.**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Try changing the encoding under the closed captions menu on the control panel. Usually, the correct encoding depends upon the language and the platform in which the subtitle was created. Try googling for the correct format for your language. The selection is remembered so you dont have to change it every time.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Try changing the encoding under the closed captions menu on the control panel. Usually, the correct encoding depends upon the language and the platform in which the subtitle was created. Try googling for the correct encoding for your language. The selection is remembered so you don't have to change it every time.
 
 **3. What about ChromeCast?**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Not supported for now. Might change in the future. Donate via Flattr to boost our morale so that we can work faster! :)
