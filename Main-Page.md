@@ -1,1 +1,0 @@
-[Main javascript file](https://github.com/guancio/ChromeOsSubtitle/blob/master/background.js)
