@@ -22,29 +22,29 @@ The media controls panel allows the user to quickly access the most used actions
 ## Shortcuts
 Shortcuts are used to implement the less commonly used features. This is to ensure that the controls panel is not cluttered with buttons.
 
-| **Shortcut**                  | **Functionality**         |
-|:-----------------------------:|:-------------------------:|
-| Ctrl + **O**                  | Open Media                |
-| **Spacebar**                  | Play/Pause                |
-| Shift/Alt/Ctrl + **Right**    | Seek Forward (3/10/60)    |
-| Shift/Alt/Ctrl + **Left**     | Seek Backward (3/10/60)   |
-| Ctrl + **Up/Down**            | Increase/Decrease Volume  |
-| Ctrl + **A**                  | Cycle Aspect Ratio        |
-| Ctrl + **F**                  | Toggle Fulscreen          |
-| Ctrl + **X**/**Z**            | Change Caption Delay      |
-| Ctrl + **+**/**-**            | Change Caption Size       |
-| Ctrl + Shift + **Arrows**     | Reposition Captions       |
-| Shift + **Up/Down**           | Change Brightness         |
-| Ctrl + **.**/**,**            | Change Play Rate (Fine)   |
-| Ctrl + Shift + **.**/**,**    | Change Play Rate (Coarse) |
-| Ctrl + **/**                  | Reset Playback Speed      | 
-| Ctrl + **D**                  | Download captions         | 
-| Ctrl + **L**                  | Toggle Loop               | 
-| Ctrl + **I**                  | Toggle Info Window        | 
-| Ctrl + **H**                  | Toggle Help Window        | 
-| Ctrl + **]**/**[**            | Next/Previous Media       | 
-| Ctrl + **Q**                  | Cycle Playlist Navigation | 
-| Alt + **Period**/**Comma**    | Change Audio Delay        | 
+| **Shortcut**                           | **Functionality**         |
+|:--------------------------------------:|:-------------------------:|
+| Ctrl + **O**                           | Open Media                |
+| **Spacebar**                           | Play/Pause                |
+| Shift/Alt/Ctrl + **Right**             | Seek Forward (3s/10s/60s) |
+| Shift/Alt/Ctrl + **Left**              | Seek Backward (3s/10s/60s)|
+| Ctrl + **Up/Down**                     | Increase/Decrease Volume  |
+| Ctrl + **A**                           | Cycle Aspect Ratio        |
+| Ctrl + **F**                           | Toggle Fulscreen          |
+| Ctrl + **X**/**Z**                     | Change Caption Delay      |
+| Ctrl + **+**/**-**                     | Change Caption Size       |
+| Ctrl + Shift + **Arrows**              | Reposition Captions       |
+| Shift + **Up/Down**                    | Change Brightness         |
+| Ctrl + **Period**/**Comma**            | Change Play Rate (Fine)   |
+| Ctrl + Shift + **Period**/**Comma**    | Change Play Rate (Coarse) |
+| Ctrl + **/**                           | Reset Playback Speed      | 
+| Ctrl + **D**                           | Download captions         | 
+| Ctrl + **L**                           | Toggle Loop               | 
+| Ctrl + **I**                           | Toggle Info Window        | 
+| Ctrl + **H**                           | Toggle Help Window        | 
+| Ctrl + **]**/**[**                     | Next/Previous Media       | 
+| Ctrl + **Q**                           | Cycle Playlist Navigation | 
+| Alt + **Period**/**Comma**             | Change Audio Delay        | 
 -------------------------------------------------------------
 
 ##  Supported Formats
@@ -63,10 +63,17 @@ Files along with their corresponding subtitle files can be dragged and dropped o
 
 The Audio Delay is implemented with the help of WebAudio API. Unfortunately, negative delays are not supported by the API and thus are not supported by the player.
 
+## Soon to Come
+
+1. Flash Support
+2. Smartphone as Remote controller.
+3. Thumbnails on the progress bar.
+4. More versatile context menu.
+
 ## FAQS
 
-**1. Why isn't 'video of some file format' not working?**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Google Chrome Browser supports only a limited number of file formats and codecs. This app doesn't add any support for new formats. The problem is difficult to solve. Try converting your file to a supported format (mp4/webm).
+**1. Why isn't 'insert some file format' not working?**  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Google Chrome Browser supports only a limited number of file formats and codecs. This app doesn't add any support for new formats (for now). The problem is difficult to solve. Try converting your file to a supported format (mp4/webm).
 
 **2. When I use 'insert language' captions, weird question marks appear instead of proper text.**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Try changing the encoding under the closed captions menu on the control panel. Usually, the correct encoding depends upon the language and the platform in which the subtitle was created. Try googling for the correct encoding for your language. The selection is remembered so you don't have to change it every time.
