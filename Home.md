@@ -30,7 +30,7 @@ Shortcuts are used to implement the less commonly used features. This is to ensu
 | Shift/Alt/Ctrl + **Left**              | Seek Backward (3s/10s/60s)|
 | Ctrl + **Up/Down**                     | Increase/Decrease Volume  |
 | Ctrl + **A**                           | Cycle Aspect Ratio        |
-| Ctrl + **F**                           | Toggle Fulscreen          |
+| Ctrl + **F**                           | Toggle Fullscreen         |
 | Ctrl + **X**/**Z**                     | Change Caption Delay      |
 | Ctrl + **+**/**-**                     | Change Caption Size       |
 | Ctrl + Shift + **Arrows**              | Reposition Captions       |
@@ -49,7 +49,7 @@ Shortcuts are used to implement the less commonly used features. This is to ensu
 
 ##  Supported Formats
 
-It must be understood that file format support is decided by the browser. We could write very complicated and resource hungry code to support Flash (FLV). It might be implemented at a later stage. Currently, formats supported include mp4, mp3, mkv, webm, m4v, ogg etc. Subtitle format support is limited to srt. This will change in the future.
+It must be understood that file format support is decided by the browser. We could write very complicated and resource hungry code to support Flash (FLV). It might be implemented at a later stage. Currently, formats supported include mp4, mp3, mkv, webm, m4v, ogg etc. Subtitle format support is limited to srt, ass, dfxp. This will change in the future.
 
 ##  Drag & Drop
 
@@ -67,8 +67,7 @@ The Audio Delay is implemented with the help of WebAudio API. Unfortunately, neg
 
 1. Flash Support
 2. Smartphone as Remote controller.
-3. Thumbnails on the progress bar.
-4. More versatile context menu.
+3. chromeCast support (Fund us for a chromeCast :)) 
 
 ## FAQS
 
