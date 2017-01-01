@@ -42,10 +42,11 @@ Shortcuts are used to implement the less commonly used features. This is to ensu
 | Ctrl + **L**                           | Toggle Loop               | 
 | Ctrl + **I**                           | Toggle Info Window        | 
 | Ctrl + **H**                           | Toggle Help Window        | 
+| Ctrl + **P**                           | Screen Grab (Screenshot)  | 
 | Ctrl + **]**/**[**                     | Next/Previous Media       | 
 | Ctrl + **Q**                           | Cycle Playlist Navigation | 
 | Alt + **Period**/**Comma**             | Change Audio Delay        | 
--------------------------------------------------------------
+----------------------------------------------------------------------
 
 ##  Supported Formats
 
@@ -81,5 +82,5 @@ The Audio Delay is implemented with the help of WebAudio API. Unfortunately, neg
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Not supported for now. Might change in the future. Donate via Flattr to boost our morale so that we can work faster! :)
 
 **4. Where can I post feature requests or report bugs?**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Here on GitHub would be the most ideal place. Create an account if don't have one and report bugs and make requests. Please go through the already existing requests/reports to avoid duplication. Also try you best to provide information while making bug reports. A simple 'doesn't work' is not going to help us at all. You could also use Chrome Web Store to make reports but GitHub is more preferable.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Here on GitHub would be the most ideal place. Create an account if you don't have one and report bugs and make requests. Please go through the already existing requests/reports to avoid duplication. Also try you best to provide information while making bug reports. A simple 'doesn't work' is not going to help us at all. You could also use Chrome Web Store to make reports but GitHub is more preferable.
 
